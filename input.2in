@@ -1,0 +1,5 @@
+abc     = 3 * (2 + 5)
+5 pqr   = 2 + abc * 3
+pqr xyz = 6 * abc + 4
+abc     = (pqr - xyz) * 2
+16 xyz  = 2 ^ (abc + 2)

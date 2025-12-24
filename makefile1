@@ -1,0 +1,12 @@
+cpp = clang++
+bins = projet
+
+all: $(bins)
+
+$(bins): %: %.l %.y
+	yacc -d -o y.tab.cpp $@.y
+	lex -l -o $@.lex.cpp $@.l
+	$(cpp) -o $@ -lfl y.tab.cpp $@.lex.cpp
+
+clean:
+	rm -rf $(bins) *.lex.cpp *.tab.{h,c}pp
